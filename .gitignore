@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+s190_becas_2s_2025.csv
+__pycache__/
+.venv/
+.env
